@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d16" />
+  <meta name="description" content="Royal Cripto — painel de parceiros e afiliados." />
+  <title>Royal Cripto | Área do parceiro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Royal Cripto início">
+        <span class="brand-mark">♛</span><span>ROYAL <b>CRIPTO</b></span>
+      </a>
+      <div class="workspace-label">ÁREA DO PARCEIRO</div>
+      <nav class="nav">
+        <button class="nav-link active" data-page="overview"><span>▦</span> Visão geral</button>
+        <button class="nav-link" data-page="referrals"><span>♧</span> Indicações</button>
+        <button class="nav-link" data-page="commissions"><span>◈</span> Comissões</button>
+        <button class="nav-link" data-page="wallet"><span>▤</span> Financeiro</button>
+        <button class="nav-link" data-page="profile"><span>⚙</span> Minha conta</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">?</div><strong>Precisa de ajuda?</strong><p>Entre em contato com nosso suporte.</p><a href="mailto:suporte@example.com">Falar com suporte ↗</a></div>
+        <div class="user-mini"><div class="avatar">JP</div><div><strong>Parceiro</strong><small>Conta demonstrativa</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Abrir menu">☰</button>
+        <div class="breadcrumb">Área do parceiro <span>/</span> <b id="crumb">Visão geral</b></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Ambiente de demonstração</span><div class="avatar small">JP</div></div>
+      </header>
+
+      <section class="content">
+        <div class="welcome-row">
+          <div><div class="eyebrow">SEGUNDA-FEIRA, 27 DE DEZEMBRO</div><h1 id="pageTitle">Visão geral</h1><p class="muted">Acompanhe seus resultados e suas indicações em um só lugar.</p></div>
+          <button class="primary-btn" id="copyLink">⧉ <span>Copiar meu link</span></button>
+        </div>
+        <div class="demo-notice"><span>ⓘ</span> Dados fictícios para demonstração. Nenhum saldo ou pagamento real está sendo processado.</div>
+        <div id="pageContent"></div>
+        <footer>© 2026 Royal Cripto. Plataforma independente de parceiros. <span>Termos de uso · Privacidade</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
